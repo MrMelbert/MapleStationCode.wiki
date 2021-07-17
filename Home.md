@@ -1,1 +1,1 @@
-Welcome to the JollyStationCode wiki!
+Pages with "JollyStation" are primarily JollyStation content. This is referring to things such as maps, species, and so on. Our unique modules and content will have regular titles.
